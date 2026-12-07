@@ -234,7 +234,7 @@ heed/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/SamanPandey-in/heed.git
+git clone https://github.com/samanx10/heed.git
 cd heed
 npm install --prefix server
 npm install --prefix client
@@ -406,7 +406,7 @@ MIT — see [LICENSE](LICENSE).
 
 <div align="center">
 
-Built by [Saman Pandey](https://github.com/SamanPandey-in)  
+Built by [Saman Pandey](https://github.com/samanx10)  
 Computer Science, VESIT Mumbai
 
 *If you're reading this as a recruiter: the interesting parts are the optimistic-concurrency-control write path on tasks, the atomic single-statement progress recompute that replaced a real lost-update bug, and the fractional-index reorder model. Happy to walk through any of it, including the k6 numbers.*
